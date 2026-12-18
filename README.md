@@ -264,3 +264,4 @@ rate(http_server_requests_seconds_sum[1m]) / rate(http_server_requests_seconds_c
 sum by (uri) (http_server_requests_seconds_count)
 
 5.Grafana Dashboard & Alerting: Verify all 4 panels (Total Requests by URI, Request Rate (RPS), Average Latency, Health Check Count) and confirm the HighAverageLatency alert rule triggers (Pending → Firing when average latency > 0.001).
+
